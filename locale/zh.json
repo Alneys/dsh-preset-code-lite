@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "轻量编码预设 (dsh-preset-code-lite)",
+    "description": "轻量编码预设合集：code-lite 集文件编辑/检索、shell、后台任务、压缩、plan-mode 与 web_fetch 于一体，介于 minimal 与 standard 之间；code-sub 在此基础上增加子代理委派（spawn/fork），适合并行分工的编码任务。"
+  }
+}

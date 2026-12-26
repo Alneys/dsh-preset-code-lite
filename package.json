@@ -1,0 +1,16 @@
+{
+  "name": "dsh-preset-code-lite",
+  "version": "1.0.0",
+  "private": true,
+  "license": "SEE LICENSE IN LICENSE",
+  "description": "Lightweight coding presets in one bundle: code-lite pairs file edit/search, shell, job controls, compaction, plan mode, and web_fetch between minimal and standard; code-sub adds subagent delegation (spawn/fork) for parallel coding work.",
+  "type": "module",
+  "exports": {
+    "./locale/*.json": "./locale/*.json"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

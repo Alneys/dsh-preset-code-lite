@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Code Lite Presets (dsh-preset-code-lite)",
+    "description": "Lightweight coding presets in one bundle: code-lite pairs file edit/search, shell, job controls, compaction, plan mode, and web_fetch between minimal and standard; code-sub adds subagent delegation (spawn/fork) for parallel coding work."
+  }
+}
